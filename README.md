@@ -1,6 +1,6 @@
 # miRDESub introduction
 
-DEPRECATED TILL UPDATE
+**DEPRECATED TILL UPDATE**
 
 
 
